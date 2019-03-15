@@ -1,7 +1,7 @@
 To import data just type:
 
 ```bash
-php artisan atlas:import /path/to/import.json
+php artisan atlasvg:import /path/to/import.json
 ```
 
 The required format is:
