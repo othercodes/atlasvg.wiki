@@ -75,6 +75,10 @@ where `$user` and `$group` are taken from `www.conf`
 
 `ln -s /etc/nginx/sites-available/example.com /etc/nginx/sites-enabled/example.com`
 
+* (re)move default vhost, for example
+
+`mv /etc/nginx/sites-enabled/default /tmp/`
+
 * restart nginx
 
 `service nginx restart`
